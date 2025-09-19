@@ -6,7 +6,7 @@ using Pomelo.EntityFrameworkCore.MySql.Scaffolding.Internal;
 
 namespace DAL.DataContexts;
 
-public partial class AppDbContext : AppDbContext
+public partial class AppDbContext : DbContext
 {
     public AppDbContext()
     {
